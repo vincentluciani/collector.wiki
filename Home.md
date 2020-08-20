@@ -29,9 +29,51 @@ Possible values are read, dispatch, write, load:
 
 The configuration folder is called configuration and is inside the base path indicated in input ( basePath parameter ). Example: if basePath is c:\test then the configuration folder's absolute path is c:\test\configuration.
 Inside this folder, you have the following folders:
+## logicalNode:
+Inside this folder you should have a file called **logicalNodes.properties** that gathers information about logical nodes.
+Parameters prefixed with "common." are common to all logical nodes. Parameters prefixed with the logical node ID are valid only for this logical node.
+Signification of parameters:
+* physicalDataSource=3
 * dataSelectionTemplate
-* logicalNode : inside this folder you should have a file called logicalNodes.properties
 * outputCreationTemplate
-* physicalDataSource
+* criteriaParameters
+* identificationColumnNumber
+* readerOutputBasePath=C:\\test_java\\output
+* writerInputBasePath=C:\\test_java\\output
+* batchForUploadBasePath=C:\\test_java\\batches_to_upload\\
+* readerBatchSize
+* writerBatchSize
+* identificationColumnName=
+* destinationIP
+* destinationPort
+
+sitemapUrl=https://www.vincent-luciani.com/sitemap.xml
+sitemapProtocol=https
+sitemapIsProxy=true
+destinationDataPool=us-en
+destinationSubDataPool=ddc
+outputCreationTemplate=002
+logicalNodeType=xml
+
+destinationDataPool=vince
+destinationSubDataPool=knowledge
+criteriaValues=todo,todo
+logicalNodeType=sitemap
+urlPattern=<loc>(.*tutorial.*?)</loc>
+outputCreationTemplate
+
+physicalDataSource
+destinationDataPool
+destinationSubDataPool
+criteriaValues=107,ZH
+logicalNodeType=Oracle
+
+
+## dataSelectionTemplate:
+
+## outputCreationTemplate:
+
+## physicalDataSource:
+
 
 
