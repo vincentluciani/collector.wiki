@@ -12,6 +12,13 @@ This application is collecting information from different datasource types and l
 
 # Specification
 ## Parameters:
+basePath: base path for the application. The full paths of input, output, and configuration file directories will be defined based on this base path.
+nodeList: list of logical node names. A logical node 
+lastBatch:
+task: 
+
+
+
 
 # Configuration
 
