@@ -12,10 +12,14 @@ This application is collecting information from different datasource types and l
 
 # Specification
 ## Parameters:
-basePath: base path for the application. The full paths of input, output, and configuration file directories will be defined based on this base path.
-nodeList: list of logical node names. A logical node is a group of data present on the source that can be processed independently. No data can be common between two logical nodes. As a result, two logical nodes can be processed in parallel. A logical node name will be used as a key to find information about the data source, the intermediate folders, the transformation of the data, the destination of the data.
-lastBatch: 
-task: possible values are read, dispatch, write, load. Read gets data from the data source and write each document or row in a file using a common format - these files are called universal files. Dispatch compares the files from the last processing with files from the current processing and moves the files currently processed to a specific folder depending if the file is new, updated, deleted or modified.  Write takes from files in common format and based on a template writes files ready to be loaded in the target database. For Elastic search databases the file created with the write option will be a bulk load file. If the destination would be a database ( not yet supported ), it would be a group of insert statements. Load uses the files created with the write option into the destination.
+### basePath: base path for the application. The full paths of input, output, and configuration file directories will be defined based on this base path.
+### nodeList: list of logical node names. A logical node is a group of data present on the source that can be processed independently. No data can be common between two logical nodes. As a result, two logical nodes can be processed in parallel. A logical node name will be used as a key to find information about the data source, the intermediate folders, the transformation of the data, the destination of the data.
+### lastBatch: 
+### task: possible values are read, dispatch, write, load:
+* **Read **gets data from the data source and write each document or row in a file using a common format - these files are called universal files.
+* **Dispatch **compares the files from the last processing with files from the current processing and moves the files currently processed to a specific folder depending if the file is new, updated, deleted or modified.  
+* **Write **takes from files in common format and based on a template writes files ready to be loaded in the target database. For Elastic search databases the file created with the write option will be a bulk load file. If the destination would be a database ( not yet supported ), it would be a group of insert statements. 
+* **Load **uses the files created with the write option into the destination.
 
 # Configuration
 
