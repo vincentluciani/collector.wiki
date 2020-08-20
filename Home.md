@@ -20,7 +20,7 @@ List of logical node names. A logical node is a group of data present on the sou
 In case the read process was interrupted, you can give the batch number of the last batch processed. The process will then start with this batch
 ### task: 
 Possible values are read, dispatch, write, load:
-* **Read **gets data from the data source and write each document or row in a file using a common format - these files are called universal files.
+* **Read** gets data from the data source and write each document or row in a file using a common format - these files are called universal files.
 * Dispatch compares the files from the last processing with files from the current processing and moves the files currently processed to a specific folder depending if the file is new, updated, deleted or modified.  
 * Write takes from files in common format and based on a template writes files ready to be loaded in the target database. For Elastic search databases the file created with the write option will be a bulk load file. If the destination would be a database ( not yet supported ), it would be a group of insert statements. 
 * Load uses the files created with the write option into the destination.
