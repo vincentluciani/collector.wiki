@@ -30,7 +30,7 @@ Possible values are read, dispatch, write, load:
 The configuration folder is called configuration and is inside the base path indicated in input ( basePath parameter ). Example: if basePath is c:\test then the configuration folder's absolute path is c:\test\configuration.
 Inside this folder, you have the following folders:
 * dataSelectionTemplate
-* logicalNode
+* logicalNode : inside this folder you should have a file called logicalNodes.properties
 * outputCreationTemplate
 * physicalDataSource
 
