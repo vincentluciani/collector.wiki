@@ -13,7 +13,7 @@ This application is collecting information from different datasource types and l
 # Specification
 ## Parameters:
 ### basePath:
-Base path for the application. The full paths of input, output, and configuration file directories will be defined based on this base path.
+Base path for the application (absolute path of this base directory of the application). The full paths of input, output, and configuration file directories will be defined relatively to this base path.
 ### nodeList:
 List of logical node names. A logical node is a group of data present on the source that can be processed independently. No data can be common between two logical nodes. As a result, two logical nodes can be processed in parallel. A logical node name will be used as a key to find information about the data source, the intermediate folders, the transformation of the data, the destination of the data.
 ### lastBatch: 
@@ -26,4 +26,12 @@ Possible values are read, dispatch, write, load:
 * **Load** uses the files created with the write option into the destination.
 
 # Configuration
+
+The configuration folder is called configuration and is inside the base path indicated in input ( basePath parameter ). Example: if basePath is c:\test then the configuration folder's absolute path is c:\test\configuration.
+Inside this folder, you have the following folders:
+* dataSelectionTemplate
+* logicalNode
+* outputCreationTemplate
+* physicalDataSource
+
 
